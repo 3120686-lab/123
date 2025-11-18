@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<animals>
+    <animal id="A001">
+        <name>Африканский лев</name>
+        <latinName>Panthera leo</latinName>
+        <classification>
+            <clazz>Млекопитающие</clazz>
+            <order>Хищные</order>
+            <family>Кошачьи</family>
+        </classification>
+        <diet>Хищник</diet>
+        <habitat>Саванны Африки</habitat>
+        <lifespan>14</lifespan>
+        <dangerLevel>Высокая</dangerLevel>
+    </animal>
+
+    <animal id="A002">
+        <name>Бенгальский тигр</name>
+        <latinName>Panthera tigris tigris</latinName>
+        <classification>
+            <clazz>Млекопитающие</clazz>
+            <order>Хищные</order>
+            <family>Кошачьи</family>
+        </classification>
+        <diet>Хищник</diet>
+        <habitat>Леса Индии и Бангладеш</habitat>
+        <lifespan>15</lifespan>
+        <dangerLevel>Высокая</dangerLevel>
+    </animal>
+
+    <animal id="A003">
+        <name>Жираф</name>
+        <latinName>Giraffa camelopardalis</latinName>
+        <classification>
+            <clazz>Млекопитающие</clazz>
+            <order>Парнокопытные</order>
+            <family>Жирафовые</family>
+        </classification>
+        <diet>Травоядное</diet>
+        <habitat>Саванны Африки</habitat>
+        <lifespan>25</lifespan>
+        <dangerLevel>Низкая</dangerLevel>
+    </animal>
+
+    <animal id="A004">
+        <name>Гигантская панда</name>
+        <latinName>Ailuropoda melanoleuca</latinName>
+        <classification>
+            <clazz>Млекопитающие</clazz>
+            <order>Хищные</order>
+            <family>Медвежьи</family>
+        </classification>
+        <diet>Травоядное</diet>
+        <habitat>Горные леса Китая</habitat>
+        <lifespan>20</lifespan>
+        <dangerLevel>Низкая</dangerLevel>
+    </animal>
+
+    <animal id="A005">
+        <name>Белоголовый орлан</name>
+        <latinName>Haliaeetus leucocephalus</latinName>
+        <classification>
+            <clazz>Птицы</clazz>
+            <order>Ястребообразные</order>
+            <family>Ястребиные</family>
+        </classification>
+        <diet>Хищник</diet>
+        <habitat>Северная Америка</habitat>
+        <lifespan>20</lifespan>
+        <dangerLevel>Средняя</dangerLevel>
+    </animal>
+
+    <animal id="A006">
+        <name>Нильский крокодил</name>
+        <latinName>Crocodylus niloticus</latinName>
+        <classification>
+            <clazz>Пресмыкающиеся</clazz>
+            <order>Крокодилы</order>
+            <family>Настоящие крокодилы</family>
+        </classification>
+        <diet>Хищник</diet>
+        <habitat>Реки и озёра Африки</habitat>
+        <lifespan>45</lifespan>
+        <dangerLevel>Высокая</dangerLevel>
+    </animal>
+
+    <animal id="A007">
+        <name>Императорский пингвин</name>
+        <latinName>Aptenodytes forsteri</latinName>
+        <classification>
+            <clazz>Птицы</clazz>
+            <order>Пингвинообразные</order>
+            <family>Пингвиновые</family>
+        </classification>
+        <diet>Хищник</diet>
+        <habitat>Антарктика</habitat>
+        <lifespan>20</lifespan>
+        <dangerLevel>Низкая</dangerLevel>
+    </animal>
+
+    <animal id="A008">
+        <name>Красная лиса</name>
+        <latinName>Vulpes vulpes</latinName>
+        <classification>
+            <clazz>Млекопитающие</clazz>
+            <order>Хищные</order>
+            <family>Псовые</family>
+        </classification>
+        <diet>Всеядное</diet>
+        <habitat>Европа, Азия, Северная Америка</habitat>
+        <lifespan>10</lifespan>
+        <dangerLevel>Средняя</dangerLevel>
+    </animal>
+</animals>

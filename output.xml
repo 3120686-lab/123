@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?><zoo>
+    <animalCard id="A001">
+        <mainInfo>
+            <name>Африканский лев</name>
+            <latinName>Panthera leo</latinName>
+        </mainInfo>
+        <biology>
+            <clazz>Млекопитающие</clazz>
+            <order>Хищные</order>
+            <family>Кошачьи</family>
+            <diet>Хищник</diet>
+        </biology>
+        <environment>
+            <habitat>Саванны Африки</habitat>
+            <lifespan>14</lifespan>
+            <dangerLevel>Высокая</dangerLevel>
+        </environment>
+    </animalCard>
+    <animalCard id="A002">
+        <mainInfo>
+            <name>Бенгальский тигр</name>
+            <latinName>Panthera tigris tigris</latinName>
+        </mainInfo>
+        <biology>
+            <clazz>Млекопитающие</clazz>
+            <order>Хищные</order>
+            <family>Кошачьи</family>
+            <diet>Хищник</diet>
+        </biology>
+        <environment>
+            <habitat>Леса Индии и Бангладеш</habitat>
+            <lifespan>15</lifespan>
+            <dangerLevel>Высокая</dangerLevel>
+        </environment>
+    </animalCard>
+    <animalCard id="A003">
+        <mainInfo>
+            <name>Жираф</name>
+            <latinName>Giraffa camelopardalis</latinName>
+        </mainInfo>
+        <biology>
+            <clazz>Млекопитающие</clazz>
+            <order>Парнокопытные</order>
+            <family>Жирафовые</family>
+            <diet>Травоядное</diet>
+        </biology>
+        <environment>
+            <habitat>Саванны Африки</habitat>
+            <lifespan>25</lifespan>
+            <dangerLevel>Низкая</dangerLevel>
+        </environment>
+    </animalCard>
+    <animalCard id="A004">
+        <mainInfo>
+            <name>Гигантская панда</name>
+            <latinName>Ailuropoda melanoleuca</latinName>
+        </mainInfo>
+        <biology>
+            <clazz>Млекопитающие</clazz>
+            <order>Хищные</order>
+            <family>Медвежьи</family>
+            <diet>Травоядное</diet>
+        </biology>
+        <environment>
+            <habitat>Горные леса Китая</habitat>
+            <lifespan>20</lifespan>
+            <dangerLevel>Низкая</dangerLevel>
+        </environment>
+    </animalCard>
+    <animalCard id="A005">
+        <mainInfo>
+            <name>Белоголовый орлан</name>
+            <latinName>Haliaeetus leucocephalus</latinName>
+        </mainInfo>
+        <biology>
+            <clazz>Птицы</clazz>
+            <order>Ястребообразные</order>
+            <family>Ястребиные</family>
+            <diet>Хищник</diet>
+        </biology>
+        <environment>
+            <habitat>Северная Америка</habitat>
+            <lifespan>20</lifespan>
+            <dangerLevel>Средняя</dangerLevel>
+        </environment>
+    </animalCard>
+    <animalCard id="A006">
+        <mainInfo>
+            <name>Нильский крокодил</name>
+            <latinName>Crocodylus niloticus</latinName>
+        </mainInfo>
+        <biology>
+            <clazz>Пресмыкающиеся</clazz>
+            <order>Крокодилы</order>
+            <family>Настоящие крокодилы</family>
+            <diet>Хищник</diet>
+        </biology>
+        <environment>
+            <habitat>Реки и озёра Африки</habitat>
+            <lifespan>45</lifespan>
+            <dangerLevel>Высокая</dangerLevel>
+        </environment>
+    </animalCard>
+    <animalCard id="A007">
+        <mainInfo>
+            <name>Императорский пингвин</name>
+            <latinName>Aptenodytes forsteri</latinName>
+        </mainInfo>
+        <biology>
+            <clazz>Птицы</clazz>
+            <order>Пингвинообразные</order>
+            <family>Пингвиновые</family>
+            <diet>Хищник</diet>
+        </biology>
+        <environment>
+            <habitat>Антарктика</habitat>
+            <lifespan>20</lifespan>
+            <dangerLevel>Низкая</dangerLevel>
+        </environment>
+    </animalCard>
+    <animalCard id="A008">
+        <mainInfo>
+            <name>Красная лиса</name>
+            <latinName>Vulpes vulpes</latinName>
+        </mainInfo>
+        <biology>
+            <clazz>Млекопитающие</clazz>
+            <order>Хищные</order>
+            <family>Псовые</family>
+            <diet>Всеядное</diet>
+        </biology>
+        <environment>
+            <habitat>Европа, Азия, Северная Америка</habitat>
+            <lifespan>10</lifespan>
+            <dangerLevel>Средняя</dangerLevel>
+        </environment>
+    </animalCard>
+</zoo>
